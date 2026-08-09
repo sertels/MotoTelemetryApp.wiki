@@ -79,7 +79,7 @@ For screenshots of the dashboard UI, see the
 ## Tech Stack
 
 - **Language:** Kotlin
-- **UI:** Jetpack Compose (Material 3), Vico charts
+- **UI:** Jetpack Compose (Material 3), hand-drawn Canvas charts
 - **Architecture:** MVVM (Service → ViewModel → Compose UI, via StateFlow)
 - **Database:** Room Database
 - **Connectivity:** Bluetooth Classic (RFCOMM), OBD-II Mode 01/03/04, and UDS (ISO 14229) Service

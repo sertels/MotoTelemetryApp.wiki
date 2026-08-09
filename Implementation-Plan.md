@@ -1,8 +1,8 @@
 # Architecture & Design Decisions
 
 The patterns and tradeoffs behind how this app is built, kept current as the app changes — not a
-one-time plan for a single round of work. See [Development Walkthrough](Development-Walkthrough)
-for what each subsystem does; this page is about *why* it's built that way.
+one-time plan for a single round of work. See `docs/walkthrough.md` for what each subsystem does;
+this doc is about *why* it's built that way.
 
 ## Service → ViewModel → UI data flow
 
@@ -102,5 +102,3 @@ interaction path, screenshot) before being reported as done — not just built a
 was learned the hard way: a fix for a dead OBD badge on Home was reported as working after only a
 build+test pass, and it turned out to have introduced a real navigation regression (Home jumping
 straight to Panel) that a screenshot would have caught immediately.
-
-Back to [Home](Home).

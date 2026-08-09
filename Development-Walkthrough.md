@@ -1,8 +1,8 @@
 # Development Walkthrough
 
 A current-state summary of every major subsystem in the app, organized by area rather than by
-when it was built. Kept up to date as features change — see [Implementation Plan](Implementation-Plan)
-for the architectural patterns behind these.
+when it was built. Kept up to date as features change — see `docs/implementation_plan.md` for the
+architectural patterns behind these.
 
 ## 1. OBD/UDS Data Acquisition (`BluetoothOBDManager`)
 
@@ -129,7 +129,7 @@ for the architectural patterns behind these.
   backup taken on an older schema restores with degraded fields instead of failing outright.
 - Requires a Web-application OAuth client (not the Android client) as the `setServerClientId(...)`
   token audience, and every signing-in account added under Audience → Test users while the consent
-  screen is in Testing status — see [Setup](Setup).
+  screen is in Testing status — see `README.md` setup steps.
 
 ## Verification Notes
 
@@ -141,5 +141,3 @@ for the architectural patterns behind these.
   silently — a logging call added inside `parseGear()`'s success branch once corrupted the returned
   gear value because `Log.w` throws in the unmocked JVM test environment and the outer catch-all
   converted that into a wrong return value.
-
-Back to [Home](Home).
